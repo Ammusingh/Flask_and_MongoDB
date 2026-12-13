@@ -37,13 +37,18 @@ def submit():
         )
 
         if response.status_code == 201:
-            return redirect(url_for('view_students'))
+            return redirect(url_for('success'))
 
     except requests.RequestException as e:
         return render_template(
             'form.html',
             error=f"Something went wrong: {e}"
         )
+
+# Success Page
+@app.route('/success')
+def success():
+    return render_template('success.html')
 
 # Task 1 : Task 1: JSON API Route
  

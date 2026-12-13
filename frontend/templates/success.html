@@ -17,6 +17,7 @@
             --card-bg: #ffffff;
             --text-main: #0f172a;
             --text-muted: #64748b;
+            --border-color: #cbd5e1;
         }
 
         * {
@@ -43,7 +44,7 @@
             padding: 2.75rem 2.5rem;
             border-radius: 1.25rem;
             text-align: center;
-            box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.08), 
+            box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.08),
                         0 8px 10px -6px rgba(15, 23, 42, 0.04);
             border: 1px solid rgba(255, 255, 255, 0.8);
             animation: fadeUp 0.5s ease-out;
@@ -99,7 +100,13 @@
             margin-bottom: 2rem;
         }
 
-        .btn-back {
+        .actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .btn-primary {
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -117,14 +124,37 @@
             box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.25);
         }
 
-        .btn-back:hover {
+        .btn-primary:hover {
             background-color: var(--primary-hover);
             transform: translateY(-1px);
             box-shadow: 0 6px 12px -2px rgba(79, 70, 229, 0.3);
         }
 
-        .btn-back:active {
+        .btn-primary:active {
             transform: translateY(0);
+        }
+
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            width: 100%;
+            padding: 0.8rem 1.25rem;
+            font-family: inherit;
+            font-size: 0.925rem;
+            font-weight: 600;
+            color: var(--text-main);
+            background-color: #f8fafc;
+            border: 1.5px solid var(--border-color);
+            text-decoration: none;
+            border-radius: 0.75rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-secondary:hover {
+            background-color: #f1f5f9;
+            border-color: #94a3b8;
         }
 
         @media (max-width: 480px) {
@@ -146,12 +176,21 @@
         <h1>Data submitted successfully</h1>
         <p>Thank you! Your student registration details have been recorded.</p>
 
-        <a href="/" class="btn-back">
-            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-            </svg>
-            <span>Go Back</span>
-        </a>
+        <div class="actions">
+            <a href="/students" class="btn-primary">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M4 14h16M4 18h16" />
+                </svg>
+                <span>View Registered Students</span>
+            </a>
+
+            <a href="/" class="btn-secondary">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+                </svg>
+                <span>Go Back to Form</span>
+            </a>
+        </div>
     </div>
 
 </body>
