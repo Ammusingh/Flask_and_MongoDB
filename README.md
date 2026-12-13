@@ -2,6 +2,8 @@
 
 A beginner-friendly web application built using **Python Flask and MongoDB**, demonstrating backend development, REST API integration, database connectivity, and dynamic HTML templating using Jinja2.
 
+This project is part of my journey to learn Python Flask, MongoDB, and backend development.
+
 # Flask and MongoDB Project
 
 ## Project Description
